@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="20" y1="20" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="silhouette" x1="120" y1="54" x2="120" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="28" fill="url(#cardBg)"/>
+  <circle cx="120" cy="120" r="96" stroke="url(#ring)" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="120" cy="92" r="34" fill="url(#silhouette)" fill-opacity="0.88"/>
+  <path d="M56 202C56 164.445 84.654 138 120 138C155.346 138 184 164.445 184 202" fill="url(#silhouette)" fill-opacity="0.82"/>
+  <rect x="64" y="190" width="112" height="26" rx="13" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="120" y="207" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">PHOTO SLOT</text>
+</svg>
